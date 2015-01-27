@@ -1,3 +1,3 @@
 # lights_2015 Documentation
 
-* Raspberry Pi setup
+* [Raspberry pi setup](Raspberry-Pi-setup)
