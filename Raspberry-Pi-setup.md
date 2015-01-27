@@ -1,0 +1,35 @@
+# Setup for our Raspberry Pi for lights
+
+Get an SD chip that is "Class 10", at least 4 Gigs.
+
+### Image the SD chip
+
+Download the latest [Raspbian](http://www.raspberrypi.org/downloads/) image. Extract the ".img" and [copy to your chip](http://computers.tutsplus.com/articles/how-to-flash-an-sd-card-for-raspberry-pi--mac-53600).
+
+Slot the SD into the Rpi and boot. Plug in the ethernet cable. On the first boot, you'll be put into the raspi-config program. The options on raspi-config change a little with each new version, but generally:
+
+* Set the keyboard layout. They've set it up as a UK keyboard which won't be right for Americans. I choose the "Generic 105-key PC", then specify the "Other" layout and then "English (US)".
+* Set the locale to be "en_US UTF-8".
+* Set the timezone
+* Enable the ssh server. Probably under the "Advanced" menu.
+* Enlarge root partition to fill SD card
+
+Once you get to a command prompt:
+
+* sudo apt-get update
+* sudo apt-get dist-upgrade
+* sudo apt-get install git vsftpd python-pip cmake libnss3 avahi-daemon daemontools daemontools-run
+* sudo apt-get install x11-apps emacs epiphany-browser
+* curl -s get.pi4j.com | sudo bash
+
+Now load the [Fadecandy](https://github.com/scanlime/fadecandy/releases)server:
+
+* wget https://github.com/scanlime/fadecandy/archive/package-02.tar.gz
+* tar -xf package-02.tar.gz
+* sudo mv fadecandy-package-02 /etc/
+* sudo chown -R root:root /etc/fadecandy-package-02
+* cd /usr/bin
+* sudo ln -s /etc/fadecandy-package-02/bin/fcserver-rpi fcserver
+
+Back on your laptop, build the lights_2015.jar file and copy over to the Raspberry pi.
+
