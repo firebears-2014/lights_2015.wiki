@@ -31,5 +31,10 @@ Now load the [Fadecandy](https://github.com/scanlime/fadecandy/releases)server:
 * cd /usr/bin
 * sudo ln -s /etc/fadecandy-package-02/bin/fcserver-rpi fcserver
 
-Back on your laptop, build the lights_2015.jar file and copy over to the Raspberry pi.
+Cloning and building lights_2015.jar
+
+Creating a backup image of the SD chip
+
+Cloning a new copy of the SD chip from the image.
+
 
