@@ -23,7 +23,7 @@ sudo apt-get install avahi-daemon daemontools daemontools-run
 sudo apt-get install x11-apps emacs epiphany-browser
 curl -s get.pi4j.com | sudo bash
 ```
-Now load the [Fadecandy](https://github.com/scanlime/fadecandy/releases)server:
+Now load the [Fadecandy](https://github.com/scanlime/fadecandy/releases) server:
 ```
 wget https://github.com/scanlime/fadecandy/archive/package-02.tar.gz
 tar -xf package-02.tar.gz
