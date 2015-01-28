@@ -23,14 +23,14 @@ sudo apt-get install x11-apps emacs epiphany-browser
 curl -s get.pi4j.com | sudo bash
 ```
 Now load the [Fadecandy](https://github.com/scanlime/fadecandy/releases)server:
-
-* wget https://github.com/scanlime/fadecandy/archive/package-02.tar.gz
-* tar -xf package-02.tar.gz
-* sudo mv fadecandy-package-02 /etc/
-* sudo chown -R root:root /etc/fadecandy-package-02
-* cd /usr/bin
-* sudo ln -s /etc/fadecandy-package-02/bin/fcserver-rpi fcserver
-
+```
+wget https://github.com/scanlime/fadecandy/archive/package-02.tar.gz
+tar -xf package-02.tar.gz
+sudo mv fadecandy-package-02 /etc/
+sudo chown -R root:root /etc/fadecandy-package-02
+cd /usr/bin
+sudo ln -s /etc/fadecandy-package-02/bin/fcserver-rpi fcserver
+```
 Cloning and building lights_2015.jar
 
 Creating a backup image of the SD chip
