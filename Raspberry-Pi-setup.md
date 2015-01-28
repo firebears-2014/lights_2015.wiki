@@ -15,13 +15,13 @@ Slot the SD into the Rpi and boot. Plug in the ethernet cable. On the first boot
 * Enlarge root partition to fill SD card
 
 Once you get to a command prompt:
-
-* sudo apt-get update
-* sudo apt-get dist-upgrade
-* sudo apt-get install git vsftpd python-pip cmake libnss3 avahi-daemon daemontools daemontools-run
-* sudo apt-get install x11-apps emacs epiphany-browser
-* curl -s get.pi4j.com | sudo bash
-
+```
+sudo apt-get update
+sudo apt-get dist-upgrade
+sudo apt-get install git vsftpd python-pip cmake libnss3 avahi-daemon daemontools daemontools-run
+sudo apt-get install x11-apps emacs epiphany-browser
+curl -s get.pi4j.com | sudo bash
+```
 Now load the [Fadecandy](https://github.com/scanlime/fadecandy/releases)server:
 
 * wget https://github.com/scanlime/fadecandy/archive/package-02.tar.gz
