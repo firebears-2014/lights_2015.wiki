@@ -18,7 +18,7 @@ Once you get to a command prompt:
 ```
 sudo apt-get update
 sudo apt-get dist-upgrade
-sudo apt-get install git vsftpd python-pip cmake libnss3 
+sudo apt-get install git vsftpd python-pip cmake libnss3 ant
 sudo apt-get install avahi-daemon daemontools daemontools-run
 sudo apt-get install x11-apps emacs epiphany-browser
 curl -s get.pi4j.com | sudo bash
@@ -33,6 +33,11 @@ cd /usr/bin
 sudo ln -s /etc/fadecandy-package-02/bin/fcserver-rpi fcserver
 ```
 Cloning and building lights_2015.jar
+```
+git clone https://github.com/firebears-2014/lights_2015.git
+cd lights_2015
+ant
+```
 
 Creating a backup image of the SD chip
 
