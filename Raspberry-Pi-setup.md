@@ -44,3 +44,12 @@ Creating a backup image of the SD chip
 Cloning a new copy of the SD chip from the image.
 
 
+***
+
+```
+APP=fcserver
+sudo mkdir -p /service/${APP}
+sudo echo "#!/bin/sh" > /service/${APP}/run
+sudo echo "exec ${APP}" >> /service/${APP}/run
+sudo chmod 755 /service/${APP}/run
+```
