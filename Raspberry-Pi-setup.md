@@ -55,9 +55,9 @@ csh -cf '/usr/bin/svscanboot /service &'
 APP=fcserver
 sudo mkdir -p /service/${APP}
 sudo chmod 1755 /service/${APP}
-sudo touch /tmp/${APP}.run
-sudo echo '#!/bin/sh' >> /tmp/${APP}.run
-sudo echo "exec ${APP}" >> /tmp/${APP}.run
-sudo chmod 755 /tmp/${APP}.run
+touch /tmp/${APP}.run
+echo '#!/bin/sh' >> /tmp/${APP}.run
+echo "exec ${APP}" >> /tmp/${APP}.run
+chmod 755 /tmp/${APP}.run
 sudo mv /tmp/${APP}.run /service/${APP}/run
 ```
