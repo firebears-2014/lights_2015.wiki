@@ -49,7 +49,9 @@ Cloning a new copy of the SD chip from the image.
 ```
 APP=fcserver
 sudo mkdir -p /service/${APP}
-sudo echo "#!/bin/sh" > /service/${APP}/run
+sudo chmod 1755 /service/${APP}
+sudo touch /service/${APP}/run
+sudo echo "#!/bin/sh" >> /service/${APP}/run
 sudo echo "exec ${APP}" >> /service/${APP}/run
 sudo chmod 755 /service/${APP}/run
 ```
