@@ -31,6 +31,8 @@ sudo mv fadecandy-package-02 /etc/
 sudo chown -R root:root /etc/fadecandy-package-02
 cd /usr/bin
 sudo ln -s /etc/fadecandy-package-02/bin/fcserver-rpi fcserver
+curl -o fcserver.json http://rieck.dyndns.org/stuff/linux/fcserver.json.txt
+sudo cp fcserver.json /etc/
 ```
 Cloning and building lights_2015.jar
 ```
