@@ -50,16 +50,16 @@ Cloning a new copy of the SD chip from the image.
 
 Add the following to /etc/init.d/rc.local:
 ```
-csh -cf '/usr/bin/svscanboot /service &'
+csh -cf '/usr/bin/svscanboot &'
 ```
 
 ```
 APP=fcserver
-sudo mkdir -p /service/${APP}
-sudo chmod 1755 /service/${APP}
+sudo mkdir -p /etc/service/${APP}
+sudo chmod 1755 /etc/service/${APP}
 touch /tmp/${APP}.run
 echo '#!/bin/sh' >> /tmp/${APP}.run
 echo "exec ${APP}" >> /tmp/${APP}.run
 chmod 755 /tmp/${APP}.run
-sudo mv /tmp/${APP}.run /service/${APP}/run
+sudo mv /tmp/${APP}.run /etc/service/${APP}/run
 ```
