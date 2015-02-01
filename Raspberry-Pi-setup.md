@@ -53,9 +53,8 @@ Add the following to /etc/init.d/rc.local:
 csh -cf '/usr/bin/svscanboot &'
 ```
 
+For each server we want to run, create a service directory and logging setup:
 ```
-
-
 APP=fcserver
 sudo mkdir -p /etc/service/${APP}
 sudo mkdir -p /var/log/${APP}
