@@ -54,6 +54,10 @@ csh -cf '/usr/bin/svscanboot &'
 ```
 
 ```
+sudo mkdir /var/log/fcserver
+sudo mkdir /var/log/lights
+sudo mkdir /etc/service
+
 APP=fcserver
 sudo mkdir -p /etc/service/${APP}
 sudo chmod 1755 /etc/service/${APP}
