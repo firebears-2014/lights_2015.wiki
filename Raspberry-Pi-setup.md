@@ -18,7 +18,7 @@ Once you get to a command prompt:
 ```
 sudo apt-get update
 sudo apt-get dist-upgrade
-sudo apt-get install git vsftpd python-pip cmake libnss3 ant avahi-daemon
+sudo apt-get install git vsftpd cmake libnss3 ant maven2 avahi-daemon
 sudo apt-get install daemontools daemontools-run csh
 sudo apt-get install x11-apps emacs epiphany-browser tightvncserver
 curl -s get.pi4j.com | sudo bash
