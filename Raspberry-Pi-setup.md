@@ -20,7 +20,7 @@ sudo apt-get update
 sudo apt-get dist-upgrade
 sudo apt-get install git vsftpd python-pip cmake libnss3 ant avahi-daemon
 sudo apt-get install daemontools daemontools-run csh
-sudo apt-get install x11-apps emacs epiphany-browser
+sudo apt-get install x11-apps emacs epiphany-browser tightvncserver
 curl -s get.pi4j.com | sudo bash
 ```
 Now load the [Fadecandy](https://github.com/scanlime/fadecandy/releases) server:
@@ -34,19 +34,19 @@ sudo ln -s /etc/fadecandy-package-02/bin/fcserver-rpi fcserver
 curl -o fcserver.json http://rieck.dyndns.org/stuff/linux/fcserver.json.txt
 sudo cp fcserver.json /etc/
 ```
-Cloning and building lights_2015.jar
+
+### Cloning and building lights_2015.jar
 ```
 git clone https://github.com/firebears-2014/lights_2015.git
 cd lights_2015
 ant install
 ```
 
-Creating a backup image of the SD chip
+### Setting up programs to run every time we boot
 
-Cloning a new copy of the SD chip from the image.
-
-
-***
+We're using [DaemonTools](http://cr.yp.to/daemontools.html) to run the Fadecandy server 
+on startup.  This tool will also watch our servers and restart them if they every
+crash.
 
 Add the following to /etc/init.d/rc.local:
 ```
@@ -54,16 +54,19 @@ csh -cf '/usr/bin/svscanboot &'
 ```
 
 ```
-sudo mkdir /var/log/fcserver
-sudo mkdir /var/log/lights
-sudo mkdir /etc/service
+
 
 APP=fcserver
 sudo mkdir -p /etc/service/${APP}
+sudo mkdir -p /var/log/${APP}
 sudo chmod 1755 /etc/service/${APP}
-touch /tmp/${APP}.run
-echo '#!/bin/sh' >> /tmp/${APP}.run
-echo "exec ${APP}" >> /tmp/${APP}.run
-chmod 755 /tmp/${APP}.run
-sudo mv /tmp/${APP}.run /etc/service/${APP}/run
+touch /etc/service/${APP}/run
 ```
+
+You'll find the service setup inside the lights_2015 project directory.  Copy
+all the run files over and make them executable.
+
+*** 
+Creating a backup image of the SD chip
+
+Cloning a new copy of the SD chip from the image.
