@@ -12,9 +12,9 @@
 * CRAZY
 
     `
-	public static final String PULSING_GREEN_ANIM = "PULSING_GREEN_ANIM";
-	public static final String MOVING_BLUE_ANIM = "MOVING_BLUE_ANIM";
-	public static final String FIRE_ANIM = "FIRE_ANIM";
-	public static final String LIFT = "LIFT";
-	public static final String CRAZY = "CRAZY";
+	    public static final String PULSING_GREEN_ANIM = "PULSING_GREEN_ANIM";
+	    public static final String MOVING_BLUE_ANIM = "MOVING_BLUE_ANIM";
+	    public static final String FIRE_ANIM = "FIRE_ANIM";
+	    public static final String LIFT = "LIFT";
+	    public static final String CRAZY = "CRAZY";
     `
