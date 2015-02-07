@@ -17,4 +17,4 @@
 	public static final String FIRE_ANIM = "FIRE_ANIM";
 	public static final String LIFT = "LIFT";
 	public static final String CRAZY = "CRAZY";
-`
+    `
