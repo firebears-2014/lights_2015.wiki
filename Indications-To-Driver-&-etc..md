@@ -2,17 +2,17 @@
 
 ### Driver Indications
 
-* Signal Scoring Area / Step
+* Signal Scoring Area / Step `[undecided]`
 * Height of Lift `LIFT`
-* Lock in on tote
-* In position to stack
-* 20 second count down ( binary) / auto countdown
+* Lock in on tote `[undecided]`
+* In position to stack `[undecided]`
+* 20 second count down ( binary) / auto countdown `BIN_ANIM`
 
 ### Bonus
-* Celebrate
-* Indicate enabled/ disabled
+* Celebrate `[undecided]`
+* Indicate enabled/ disabled - disabled: `FIRE_ANIM`
 
-# Aesthetic
+# Aesthetics
 * Behind fire simulate fire
 * Light elevator support
 * Underglow
