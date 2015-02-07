@@ -3,7 +3,7 @@
 ### Driver Indications
 
 * Signal Scoring Area / Step
-* Height of Lift
+* Height of Lift `LIFT`
 * Lock in on tote
 * In position to stack
 * 20 second count down ( binary) / auto countdown
