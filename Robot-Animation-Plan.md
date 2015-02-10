@@ -1,7 +1,7 @@
 
                 | Lift1      | Lift2      |  Electrical Box | Underglow  | Celebration Ring
 --------------- | ---------- | ---------- | ----------  | -------------- | -----------
-Disabled (NYI)  |   Fire     |   Fire     |    Fire     |      Fire      |    Fire 
+Disabled        |   Fire     |   Fire     |    Fire     |      Fire      |    Fire 
 Autonomous (NYI)|  Binary    |  Binary    |   Pulsing    |   Caterpillar  |  Alliance color
 Teleop (NYI)    |  Lift      |     Lift   | Pulsing red/yellow |  Caterpillar yellow | Pulsing red/yellow
 Teleop, last 20 (NYI) |    Lift    |     Lift   | Pulsing red/white  |  Caterpillar white | Pulsing red/white
