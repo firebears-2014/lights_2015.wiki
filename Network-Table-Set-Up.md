@@ -3,6 +3,7 @@
 2. strip0.value - progression
 3. strip0.bg - background animation name
 4. strip0.dim - 0-255 transparent -to- opaque background animation
+5. strip0.color - specific color from constants
 
 # animation names
 * PULSING_GREEN_ANIM
