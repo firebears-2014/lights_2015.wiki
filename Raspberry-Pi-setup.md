@@ -44,7 +44,7 @@ ant install
 
 ### Setting up a static IP address
 
-We want to assign a static IP address, so the Pi networking will work correct
+We want to assign a [static IP address](http://www.raspberry-asterisk.org/faq/#static), so the Pi networking will work correct
 even if a DHCP service isn't available.
 ```
 cd /etc/network
