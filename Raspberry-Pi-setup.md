@@ -42,6 +42,24 @@ cd lights_2015
 ant install
 ```
 
+### Setting up a static IP address
+
+We want to assign a static IP address, so the Pi networking will work correct
+even if a DHCP service isn't available.
+```
+cd /etc/network
+sudo cp interfaces interfaces.dynamic
+sudo vi interfaces
+```
+
+Change the line that says `iface eth0 inet dhcp` to 
+```
+iface eth0 inet static
+    address 10.28.46.19
+    netmask 255.0.0.0
+    gateway 10.28.46.1
+```
+
 ### Setting up programs to run every time we boot
 
 We're using [DaemonTools](http://cr.yp.to/daemontools.html) to run the Fadecandy server 
